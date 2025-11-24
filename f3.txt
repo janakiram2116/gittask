@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 third file is modified from first branch
 
+=======
+third file modified
+>>>>>>> third
