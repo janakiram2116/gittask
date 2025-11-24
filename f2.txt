@@ -1,7 +1,10 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 second file is modified from first branch
 
 
 =======
 second file modified
 >>>>>>> third
+=======
+>>>>>>> parent of 6327573 (in first branch all files are modified)
