@@ -1,1 +1,9 @@
+<<<<<<< HEAD
 first file modified second branch
+=======
+<<<<<<< HEAD
+first file is modified from first branch
+=======
+first file is modified
+>>>>>>> third
+>>>>>>> first
